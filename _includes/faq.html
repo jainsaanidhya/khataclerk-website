@@ -1,0 +1,13 @@
+{%- comment -%}
+  Renders the `faq` list from a post's front matter as a visible FAQ section.
+  The article layout emits matching FAQPage structured data from the same list,
+  so the visible answers and the structured data cannot drift apart.
+  Usage in a post: {% include faq.html %}
+{%- endcomment -%}
+{%- if page.faq -%}
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+{%- for item in page.faq %}
+<h3>{{ item.q | escape }}</h3>
+{{ item.a | markdownify }}
+{%- endfor %}
+{%- endif -%}
