@@ -8,7 +8,7 @@ Published articles are Markdown files in `_posts/` with YAML frontmatter. Use a 
 
 Unpublished work belongs in `_drafts/`. Drafts are excluded from the public build by default. To preview locally, install Ruby and a compatible Jekyll version, then run `jekyll serve --drafts` from the repository root. GitHub Pages builds the committed `_posts/` articles automatically; drafts remain unpublished.
 
-The Resources index is generated from published posts. `sitemap.xml` is a Jekyll template and updates with public HTML pages and published posts. No Node.js, npm, CMS, or extra Jekyll plugin is required.
+The Resources index is generated from published posts. `sitemap.xml` is a Jekyll template that lists the homepage, every page with front matter, and every published post on each build. Add `sitemap: false` to a page's or post's front matter to leave it out. A post's `<lastmod>` is its publish date; after a substantial update, set `last_modified_at: YYYY-MM-DD` in its front matter. No Node.js, npm, CMS, or extra Jekyll plugin is required.
 
 ## GitHub Pages deployment
 
